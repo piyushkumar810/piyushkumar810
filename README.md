@@ -8,6 +8,12 @@ Data Engineering Enthusiast ⚙️ | Python Developer 🐍 | Ex-Web Developer �
   <img src="https://readme-typing-svg.herokuapp.com/?lines=Data+Engineering;Python+Developer;Building+Data+Pipelines;Always+Learning&center=true&width=500&height=45">
 </p>
 
+<p align="center">
+  <a href="https://portfolio-website-as6p.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐-Visit%20My%20Portfolio-0A66C2?style=for-the-badge" alt="Portfolio"/>
+  </a>
+</p>
+
 ---
 
 ## 🚀 About Me
