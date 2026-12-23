@@ -12,7 +12,7 @@ Data Engineering Enthusiast ⚙️ | Python Developer 🐍 | Ex-Web Developer �
   <a href="https://portfolio-website-as6p.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/🌐-Visit%20My%20Portfolio-0A66C2?style=for-the-badge" alt="Portfolio"/>
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://library-management-system-one-sage.vercel.app/library" target="_blank">
     <img src="https://img.shields.io/badge/📚-Library%20Management%20System-2E8B57?style=for-the-badge" alt="Library Management System"/>
   </a>
